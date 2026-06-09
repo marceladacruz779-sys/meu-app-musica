@@ -10,11 +10,11 @@ const HomeStackNavigator = () => {
     <Stack.Navigator
       screenOptions={{
         headerStyle: {
-          backgroundColor: '#FF4545',
+          backgroundColor: '#121212',
           elevation: 0, 
           shadowOpacity: 0,
         },
-        headerTintColor: '#333333',
+        headerTintColor: '#838383',
         headerTitleStyle: {
           fontWeight: 'bold',
         },
